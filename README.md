@@ -38,6 +38,10 @@ Nothing else needs to be installed; Java is built in.
 - **Try an item:** copy an item in game (Ctrl+C) or from the trade site, paste it in, and see what it
   does to your resistances, life, attributes, requirements and priority score, including whether a
   flux could fix a resistance that falls short.
+- **Compare items:** paste several trade listings for the same slot and see them side by side: score
+  gain, price, score per divine, resistances after the swap, life and requirements. It says which is
+  the biggest upgrade, which is the best value, and what the extra cost of a pricier item buys.
+  Rings are tried in both ring slots.
 - **Live currency rates** from poe.ninja, so a "max 1 divine" search also finds listings priced in
   exalted orbs at the real rate.
 
