@@ -1,0 +1,60 @@
+# Gear Sage
+
+A desktop app for finding gear upgrades in **Path of Exile 2**.
+
+Import your character, pick the piece of gear you want to replace, and Gear Sage opens the official
+trade site with the right search already filled in: the mods your build wants, real tier minimums,
+your price limit and the level you can equip.
+
+## Download
+
+Get the latest version from **[Releases](https://github.com/Capt-Obviouse/gear-sage-releases/releases/latest)**.
+Nothing else needs to be installed; Java is built in.
+
+| System | File | How to run |
+| --- | --- | --- |
+| Windows 10/11 | `Gear-Sage-…-windows.zip` | Unzip anywhere, open the `Gear Sage` folder, run `Gear Sage.exe`. |
+| Mac (Apple Silicon) | `Gear-Sage-…-mac-arm64.dmg` | Open the dmg and drag Gear Sage into Applications. |
+
+**First launch warnings.** The app isn't code-signed, so your computer will be cautious the first time:
+
+- **Windows:** if "Windows protected your PC" appears, click **More info**, then **Run anyway**.
+- **Mac:** if it says the app can't be opened, go to **System Settings → Privacy & Security**,
+  scroll down and click **Open Anyway**. If it says the app is "damaged", open Terminal and run
+  `xattr -dr com.apple.quarantine "/Applications/Gear Sage.app"`, then open it again.
+
+## What it does
+
+- **Import a character** from a Path of Building code or pobb.in link (on poe.ninja, use its
+  "Copy PoB code" button), or from your pathofexile.com account. Save several characters and switch
+  between them.
+- **See every equipped item** with each mod's tier, e.g. "T3 of 6".
+- **Build a trade search** for any slot: add mods, pick a tier and the minimum is set for you.
+  Choose instant buyout or in-person trades, rarity, a max price and a max required level.
+- **Build priorities:** list the stats your build cares about and their weights, and the search
+  ranks results by them. Resistances can be set to "just need enough", so items aren't ranked
+  higher for piling on resistances you don't need.
+- **Resistance balancing:** with a Path of Building code, Gear Sage knows how far over the cap each
+  resistance is, so a replacement only has to give what you'd actually be short of.
+- **Try an item:** copy an item in game (Ctrl+C) or from the trade site, paste it in, and see what it
+  does to your resistances, life, attributes, requirements and priority score, including whether a
+  flux could fix a resistance that falls short.
+- **Live currency rates** from poe.ninja, so a "max 1 divine" search also finds listings priced in
+  exalted orbs at the real rate.
+
+Weighted (ranked) searches need you to be logged in to pathofexile.com in your browser.
+
+## Your data
+
+Characters and settings are stored on your computer in a `.gear-sage` folder in your home folder.
+The app only talks to pathofexile.com, poe.ninja, pobb.in and GitHub (for game data from Path of
+Building).
+
+## Problems or ideas
+
+Open an [issue](https://github.com/Capt-Obviouse/gear-sage-releases/issues) and include what you
+clicked and what happened.
+
+---
+
+Gear Sage is a fan-made tool and isn't affiliated with or endorsed by Grinding Gear Games.
