@@ -45,14 +45,17 @@ Weighted (ranked) searches need you to be logged in to pathofexile.com in your b
 
 ## Your data
 
-Characters and settings are stored on your computer in a `.gear-sage` folder in your home folder.
+Characters, settings and a log file are stored on your computer in a `.gear-sage` folder in your
+home folder. Nothing is sent anywhere unless you send a report.
 The app only talks to pathofexile.com (trade search data), poe.ninja (currency rates), pobb.in and
 GitHub (game data from Path of Building).
 
 ## Problems or ideas
 
-Open an [issue](https://github.com/Capt-Obviouse/gear-sage-releases/issues) and include what you
-clicked and what happened.
+Use **Report a bug** or **Send feedback** at the bottom right of the app. A report includes what you
+write, the app version and your operating system. You choose whether to add a screenshot of the app,
+its log file, and your character's Path of Building code. If something crashes, the app offers to
+send a report with the error details.
 
 ---
 
