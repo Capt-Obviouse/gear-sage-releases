@@ -25,9 +25,8 @@ Nothing else needs to be installed; Java is built in.
 
 ## What it does
 
-- **Import a character** from a Path of Building code or pobb.in link (on poe.ninja, use its
-  "Copy PoB code" button), or from your pathofexile.com account. Save several characters and switch
-  between them.
+- **Import a character** from a Path of Building code or pobb.in link. On poe.ninja, open your
+  character and use its "Copy PoB code" button. Save several characters and switch between them.
 - **See every equipped item** with each mod's tier, e.g. "T3 of 6".
 - **Build a trade search** for any slot: add mods, pick a tier and the minimum is set for you.
   Choose instant buyout or in-person trades, rarity, a max price and a max required level.
@@ -47,8 +46,8 @@ Weighted (ranked) searches need you to be logged in to pathofexile.com in your b
 ## Your data
 
 Characters and settings are stored on your computer in a `.gear-sage` folder in your home folder.
-The app only talks to pathofexile.com, poe.ninja, pobb.in and GitHub (for game data from Path of
-Building).
+The app only talks to pathofexile.com (trade search data), poe.ninja (currency rates), pobb.in and
+GitHub (game data from Path of Building).
 
 ## Problems or ideas
 
@@ -57,4 +56,4 @@ clicked and what happened.
 
 ---
 
-Gear Sage is a fan-made tool and isn't affiliated with or endorsed by Grinding Gear Games.
+This product isn't affiliated with or endorsed by Grinding Gear Games in any way.
