@@ -42,6 +42,8 @@ Nothing else needs to be installed; Java is built in.
   gain, price, score per divine, resistances after the swap, life and requirements. It says which is
   the biggest upgrade, which is the best value, and what the extra cost of a pricier item buys.
   Rings are tried in both ring slots.
+- **Equip what you buy:** after buying an item, equip it in the app (from Try an item or Compare items)
+  so your resistances stay right without waiting for a new Path of Building code. Undo is one click.
 - **Live currency rates** from poe.ninja, so a "max 1 divine" search also finds listings priced in
   exalted orbs at the real rate.
 
