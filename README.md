@@ -44,6 +44,8 @@ Nothing else needs to be installed; Java is built in.
   Rings are tried in both ring slots.
 - **Equip what you buy:** after buying an item, equip it in the app (from Try an item or Compare items)
   so your resistances stay right without waiting for a new Path of Building code. Undo is one click.
+- **Update from game:** changed a rune, quality or craft? Copy the item in game (Ctrl+C) and paste it into
+  "Update from game..." to keep Gear Sage in step.
 - **Live currency rates** from poe.ninja, so a "max 1 divine" search also finds listings priced in
   exalted orbs at the real rate.
 
